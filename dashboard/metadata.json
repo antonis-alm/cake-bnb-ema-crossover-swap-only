@@ -1,0 +1,5 @@
+{
+  "display_name": "CAKE/BNB EMA Crossover",
+  "description": "EMA crossover swap dashboard for CAKE/BNB on PancakeSwap V3 with active side, cooldown, and realized cycle metrics.",
+  "icon": "📈"
+}

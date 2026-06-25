@@ -1,0 +1,41 @@
+{
+  "chain": "bsc",
+  "protocol": "pancakeswap_v3",
+  "base_token": "CAKE",
+  "quote_token": "BNB",
+  "timeframe": "5m",
+  "fast_ema_period": 5,
+  "slow_ema_period": 10,
+  "equal_ema_action": "hold",
+  "buy_quote_balance_pct": "0.95",
+  "quote_buffer_pct": "0.05",
+  "sell_base_balance_pct": "1.0",
+  "cooldown_confirmed_candles": 1,
+  "max_slippage_bps": 50,
+  "max_price_impact_bps": 50,
+  "min_quote_trade_pct_of_balance": "0.01",
+  "min_base_trade_pct_of_balance": "0.01",
+  "dust_balance_pct": "0.001",
+  "force_action": "",
+  "swap_pool_selection_mode": "fixed",
+  "fixed_swap_fee_tier": 2500,
+  "token_funding": [
+    {
+      "symbol": "CAKE",
+      "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+      "amount": "5",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "BNB",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "amount": "5",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "BNB": 20,
+    "WBNB": 20,
+    "CAKE": 500
+  }
+}
